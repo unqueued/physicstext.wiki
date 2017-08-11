@@ -2,7 +2,7 @@
 - [ ] [ch11p10P](ch11p10P)
 - [ ] [ch11p10Q](ch11p10Q)
 - [ ] [ch11p11MCQ](ch11p11MCQ)
-- [ ] [ch11p11P](ch11p11P)
+- [x] [ch11p11P](ch11p11P)
 - [ ] [ch11p11Q](ch11p11Q)
 - [ ] [ch11p12MCQ](ch11p12MCQ)
 - [ ] [ch11p12P](ch11p12P)
