@@ -1,0 +1,4 @@
+<section class="problem TBS_PROBLEM has-content" data-id="2Q" style=""><header>Problem</header><div class="problem-content"><div class="problem-html"><div class="html"><div class="question">  <p>Real
+ springs have mass. Will the true period and frequency be larger or 
+smaller than given by the equations for a mass oscillating on the end of
+ an idealized massless spring? Explain.</p></div></div></div></div><section class="solution TBS_SOLUTION"><header>Step-by-step solution</header><ol class="steps"><li><section class="step TBS_SOLUTION_STEP opened" data-id="11-2q-0"><header class="step-header"><span class="step-num">Step 1 </span><span class="step-total">of 1</span></header><div class="content"><img alt="" src="ch11p2Q-files_simplified/10213226-1.png"></div></section></li></ol><!-- react-text: 326 --><!-- /react-text --></section></section>

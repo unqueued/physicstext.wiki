@@ -1,0 +1,14 @@
+<section class="problem TBS_PROBLEM has-content" data-id="14MCQ" style=""><header>Problem</header><div class="problem-content"><div class="problem-html"><div class="html"><div class="question">  <p>A
+ student attaches one end of a Slinky to the top of a table. She holds 
+the other end in her hand, stretches it to a length , and then moves it 
+back and forth to send a wave down the Slinky. If she next moves her 
+hand faster while keeping the length of the Slinky the same, how does 
+the wavelength down the Slinky change? </p>  <p>(<i>a</i>) It increases.</p>  <p>(<i>b</i>) It stays the same.</p>  <p>(<i>c</i>) It decreases.</p></div></div></div></div><section class="solution TBS_SOLUTION"><header>Step-by-step solution</header><ol class="steps"><li><section class="step TBS_SOLUTION_STEP opened" data-id="11-14mcq-0"><header class="step-header"><span class="step-num">Step 1 </span><span class="step-total">of 2</span></header><div class="content"><div class="html step-html"><div class="answer">  <p>The wave length <img src="ch11p14MCQ-files_simplified/11449-11-14MCQ-i1.png"> of wave can be expressed as follows:</p>  <p>    <img src="ch11p14MCQ-files_simplified/11449-11-14MCQ-i2.png">  </p>  <p>Here, <img src="ch11p14MCQ-files_simplified/11449-11-14MCQ-i3.png"> is the speed of the wave and <img src="ch11p14MCQ-files_simplified/11449-11-14MCQ-i4.png"> is the frequency.</p>  </div></div></div></section></li><li><section class="step TBS_SOLUTION_STEP opened" data-id="11-14mcq-1"><header class="step-header"><span class="step-num">Step 2 </span><span class="step-total">of 2</span></header><div class="content"><div class="html step-html"><div class="answer">  <p>The speed of the slinky is expressed in terms of tension<img src="ch11p14MCQ-files_simplified/11449-11-14MCQ-i5.png"> and the linear mass density<img src="ch11p14MCQ-files_simplified/11449-11-14MCQ-i6.png"> as follows:</p>  <p>    <img src="ch11p14MCQ-files_simplified/11449-11-14MCQ-i7.png"> </p>  <p>As
+ the tension and the linear mass density depend in the type of material,
+ the speed of the wave does not affected by the fast oscillations of the
+ slinky. This means that the speed of the wave remains constant.</p>  <p>So,
+ the wavelength varies with the frequency of the slinky. From the 
+expression, the wavelength is inversely proportional to the frequency.</p>  <p>    <img src="ch11p14MCQ-files_simplified/11449-11-14MCQ-i8.png"> </p>  <p>If
+ the student moves her hand faster while keeping the length of slinky 
+same, then the number of cycles of the slinky per second increases. As a
+ result, the frequency increases. </p>  <p>Since the wavelength is inversely varies with the frequency, the wavelength of the slinky <b>decreases</b>.</p>  <p>Thus, the correct option is<img src="ch11p14MCQ-files_simplified/11449-11-14MCQ-i9.png">.</p></div></div></div></section></li></ol><!-- react-text: 336 --><!-- /react-text --></section></section>
